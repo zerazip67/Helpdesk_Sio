@@ -28,7 +28,9 @@ $est_connecte = isset($_SESSION['user_id']);
                 <a href="inscription.php" class="btn btn-primary btn-lg w-100">S'inscrire</a>
 
             <?php endif; ?>
-
+            <?php if ($est_connecte): ?>
+                <a href="dashboard.php" class="btn btn-primary btn-lg w-100">Vos tickets</a>
+            <?php endif; ?>
         </div>
     </div>
 
